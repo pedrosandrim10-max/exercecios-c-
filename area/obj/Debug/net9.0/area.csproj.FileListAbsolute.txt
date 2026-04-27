@@ -1,0 +1,14 @@
+C:\Users\26015\exercicios\area\bin\Debug\net9.0\area.exe
+C:\Users\26015\exercicios\area\bin\Debug\net9.0\area.deps.json
+C:\Users\26015\exercicios\area\bin\Debug\net9.0\area.runtimeconfig.json
+C:\Users\26015\exercicios\area\bin\Debug\net9.0\area.dll
+C:\Users\26015\exercicios\area\bin\Debug\net9.0\area.pdb
+C:\Users\26015\exercicios\area\obj\Debug\net9.0\area.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\26015\exercicios\area\obj\Debug\net9.0\area.AssemblyInfoInputs.cache
+C:\Users\26015\exercicios\area\obj\Debug\net9.0\area.AssemblyInfo.cs
+C:\Users\26015\exercicios\area\obj\Debug\net9.0\area.csproj.CoreCompileInputs.cache
+C:\Users\26015\exercicios\area\obj\Debug\net9.0\area.dll
+C:\Users\26015\exercicios\area\obj\Debug\net9.0\refint\area.dll
+C:\Users\26015\exercicios\area\obj\Debug\net9.0\area.pdb
+C:\Users\26015\exercicios\area\obj\Debug\net9.0\area.genruntimeconfig.cache
+C:\Users\26015\exercicios\area\obj\Debug\net9.0\ref\area.dll
